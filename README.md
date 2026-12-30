@@ -22,7 +22,7 @@ The goal of this project is to develop a regression model that learns relationsh
 
 The project uses a Tehran house price dataset stored in:
 
-`1632300362534233.csv`
+`tehran_houses.csv`
 
 ### Dataset Overview
 
@@ -232,7 +232,7 @@ cd house-price-prediction
 Install the required libraries:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+pip install -r requirements.txt
 ```
 
 ### 4. Launch Jupyter Notebook
@@ -243,9 +243,9 @@ jupyter notebook
 
 ### 5. Open the Project Notebook
 
-Open `Untitled-1.ipynb` and execute the notebook cells sequentially.
+Open `house_price_prediction.ipynb` and execute the notebook cells sequentially.
 
-Make sure the dataset file `1632300362534233.csv` is in the same directory as the notebook.
+Make sure the dataset file `tehran_houses.csv` is in the same directory as the notebook.
 
 ## 📖 What I Learned
 
@@ -286,22 +286,22 @@ Potential improvements for future versions include:
 ```text
 house-price-prediction/
 │
-├── 1632300362534233.csv   # Tehran housing dataset
-│
-├── Untitled-1.ipynb       # Data analysis, preprocessing,
-│                          # feature engineering, model training
-│                          # and evaluation
-│
-└── README.md              # Project documentation
+├── house_price_prediction.ipynb   # Data analysis, preprocessing,
+│                                  # feature engineering, model training
+│                                  # and evaluation
+├── tehran_houses.csv              # Tehran housing dataset
+├── requirements.txt               # Python dependencies
+├── .gitignore
+└── README.md                      # Project documentation
 ```
 
 ## ▶️ How to Run
 
 1. Clone the repository.
-2. Install the required Python libraries.
-3. Make sure the CSV dataset is in the project directory.
+2. Install the required libraries with `pip install -r requirements.txt`.
+3. Make sure `tehran_houses.csv` is in the project directory.
 4. Launch Jupyter Notebook.
-5. Open `Untitled-1.ipynb`.
+5. Open `house_price_prediction.ipynb`.
 6. Run the notebook cells sequentially.
 
 ## 👩‍💻 Author
